@@ -1,0 +1,103 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", Arial, sans-serif;
+  background: #ffffff;
+  color: #222;
+}
+
+/* Hero Section */
+.imgaa {
+  position: relative;
+  width: 100%;
+}
+
+.imgaa img {
+  object-fit: cover;
+  filter: brightness(65%);
+}
+
+.lockee {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: #fff;
+}
+
+.lockee h1 {
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.lockee span {
+  color: #00d4ff;
+}
+
+.lockee a {
+  display: inline-block;
+  margin-top: 10px;
+  text-decoration: none;
+  color: #fff;
+  font-size: 16px;
+  opacity: 0.9;
+}
+
+.lockee a:hover {
+  text-decoration: underline;
+}
+
+/* Services Section */
+.al {
+  padding: 80px 8%;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 30px;
+  background: #f8f9fa;
+}
+
+/* Common Card Style */
+.al > div {
+  background: #fff;
+  padding: 30px 20px;
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.08);
+  transition: all 0.35s ease;
+  cursor: pointer;
+}
+
+.al > div:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.15);
+}
+
+/* Images */
+.al img {
+  margin-bottom: 20px;
+}
+
+/* Titles */
+.al h2 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #0b5ed7;
+}
+
+/* Description */
+.al p {
+  font-size: 15px;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* Responsive */
+

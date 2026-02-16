@@ -1,0 +1,144 @@
+.lock h1 {
+    color: #fff;
+    font-size: 60px;
+    margin-top: -540px;
+    margin-left: 410px;
+}
+
+.bttn {
+    margin-left: 400px;
+    margin-top: 20px;
+    height: 50px;
+    width: 250px;
+    background-color: rgb(105, 251, 105);
+    color: #fff;
+    font-size: 16px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+
+.bttn:hover {
+    transform: scale(1.1);
+}
+
+.bttn1 {
+    margin-left: 400px;
+    margin-top: 20px;
+    height: 50px;
+    width: 250px;
+    background-color: rgb(70, 70, 199);
+    color: #fff;
+    font-size: 16px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+
+.bttn1:hover {
+    transform: scale(1.1);
+}
+
+.bttn2 {
+    margin-left: 400px;
+    margin-top: 30px;
+    height: 50px;
+    width: 150px;
+    color: #fff;
+    font-size: 16px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    background: rgb(101, 101, 214);
+}
+
+.bttn3 {
+    margin-left: 20px;
+    margin-top: 30px;
+    height: 50px;
+    width: 170px;
+    background: none;
+    color: #fff;
+    font-size: 16px;
+    border-radius: 10px;
+    border: 2px solid #fff;
+    cursor: pointer;
+}
+
+.bttn2:hover {
+    transform: scale(1.1);
+}
+
+.bttn3:hover {
+    transform: scale(1.1);
+}
+
+.lock {
+    position: absolute;
+    color: #fff;
+    z-index: 2;
+}
+
+.imm {
+    position: relative;
+    text-align: center;
+}
+
+
+.imm::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(1px);
+    z-index: 1;
+}
+
+
+spam {
+    margin-left: 10px;
+}
+
+.lock p {
+    color: #fff;
+    font-size: 25px;
+    margin-left: 400px;
+    margin-top: 20px;
+}
+
+@keyframes im{
+    0% {
+        transform: translateX(0%);
+    }
+
+    25% {
+        transform: translateX(-25%);
+    }
+
+    25% {
+        transform: translateX(-25%);
+    }
+
+    50% {
+        transform: translateX(-50%);
+    }
+
+    50% {
+        transform: translateX(-50%);
+    }
+
+    75% {
+        transform: translateX(-75%);
+    }
+
+    75% {
+        transform: translateX(-75%);
+    }
+
+    0% {
+        transform: translateX(0%);
+    }
+
+}
